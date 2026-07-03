@@ -1,6 +1,9 @@
-           I have left the ruins, and now stand before the mirrors
-<img width="1200" height="554" alt="image" src="https://github.com/user-attachments/assets/f5e8bb9d-6924-4f36-9099-fa9556a010ec" />
-                       *the future? ... does it matter?*
+          I love beauty very much, and at the same time, I am also controlled by it
+<img width="904" height="384" alt="image" src="https://github.com/user-attachments/assets/96dd30cb-39ef-4165-92d9-c0a0ff59d6e8" />
+   
+   I never feel like I've had enough.
+
+                      and I also thank you
 
 
 
