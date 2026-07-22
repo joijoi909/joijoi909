@@ -1,11 +1,6 @@
          .
-<img width="736" height="510" alt="image" src="https://github.com/user-attachments/assets/3f8533ad-4d12-4116-904a-707dbb4f0c6f" />
+<img width="736" height="824" alt="image" src="https://github.com/user-attachments/assets/6fc31135-f8ce-4979-93a0-1749e66ac6de" />
 
-
-
-
-   
-  just hug me 
 
                     .
 
